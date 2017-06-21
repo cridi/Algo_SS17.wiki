@@ -7,7 +7,7 @@ EINGABEDATEN
 Nets: a:IN; b:Out; c: CMN; d,e: Internal; //CMN entspricht Masse 
 R1:R ( a, d); 
 C2:C ( d, b); 
-L4:L ( b, c ); [1]
+L4:L ( b, c );
 
 AUSGABE
 
